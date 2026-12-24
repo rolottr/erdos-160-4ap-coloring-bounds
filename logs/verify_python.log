@@ -1,0 +1,14 @@
+=== 1. Exact Small Baselines (OEIS A402186 / scottschluer) ===
+  [OK] baseline_k3_N12: k= 3, N= 12 (   18 4-APs checked, 0 bad)
+  [OK] baseline_k4_N22: k= 4, N= 22 (   70 4-APs checked, 0 bad)
+  [OK] baseline_k5_N35: k= 5, N= 35 (  187 4-APs checked, 0 bad)
+  [OK] from_scratch_k7_N71: k= 7, N= 71 (  805 4-APs checked, 0 bad)
+
+=== 2. New Frontier Witnesses (k = 8..12) ===
+  [OK] frontier_k8_N98: k= 8, N= 98 ( 1552 4-APs checked, 0 bad) | neg-ctrl flip pos 1 (0->1) -> caught (1, 13, 25, 37)
+  [OK] frontier_k9_N123: k= 9, N=123 ( 2460 4-APs checked, 0 bad) | neg-ctrl flip pos 1 (5->0) -> caught (1, 40, 79, 118)
+  [OK] frontier_k10_N154: k=10, N=154 ( 3876 4-APs checked, 0 bad) | neg-ctrl flip pos 1 (9->0) -> caught (1, 15, 29, 43)
+  [OK] frontier_k11_N186: k=11, N=186 ( 5673 4-APs checked, 0 bad) | neg-ctrl flip pos 1 (8->1) -> caught (1, 23, 45, 67)
+  [OK] frontier_k12_N224: k=12, N=224 ( 8251 4-APs checked, 0 bad) | neg-ctrl flip pos 1 (10->0) -> caught (1, 21, 41, 61)
+
+ALL WITNESSES AND NEGATIVE CONTROLS PASSED in 0.007s.

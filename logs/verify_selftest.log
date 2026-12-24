@@ -1,0 +1,2 @@
+PLANTED_FAULT_REJECTED: VIOLATION: frontier_k8_N98 failed check: ('bad_4ap', (1, 13, 25, 37), (1, 5, 1, 5))
+CONTROL_OK

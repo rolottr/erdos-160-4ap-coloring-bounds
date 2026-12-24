@@ -1,0 +1,27 @@
+{
+  "problem": "Erdos #160",
+  "title": "New Explicit Lower Bounds on M(k) (Upper Bounds on h(N)) for 4-AP Colourings with >= 3 Colours (k = 8..12)",
+  "claim_scope": "PARTIAL (finite explicit colouring witnesses extending M(8) and establishing explicit frontiers for M(9..12); asymptotic growth of h(N) remains OPEN)",
+  "baselines_OEIS_A402186_and_scottschluer": {
+    "M(3)": 12,
+    "M(4)": 22,
+    "M(5)": 35,
+    "M(6)": 53,
+    "M(7)_lb": 76,
+    "M(8)_lb": 97
+  },
+  "new_frontier": {
+    "M(8)_lb": 98,
+    "M(9)_lb": 123,
+    "M(10)_lb": 154,
+    "M(11)_lb": 186,
+    "M(12)_lb": 224
+  },
+  "total_4aps_verified": {
+    "N=98": 1552,
+    "N=123": 2460,
+    "N=154": 3876,
+    "N=186": 5673,
+    "N=224": 8251
+  }
+}

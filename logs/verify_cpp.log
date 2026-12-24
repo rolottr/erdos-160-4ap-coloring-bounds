@@ -1,0 +1,10 @@
+[CPP OK] data/CWIN_K3_N12.txt: k=3, N=12 (18 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K4_N22.txt: k=4, N=22 (70 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K5_N35.txt: k=5, N=35 (187 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/FWIN_K7_N71.txt: k=7, N=71 (805 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K8_N98.txt: k=8, N=98 (1552 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K9_N123.txt: k=9, N=123 (2460 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K10_N154.txt: k=10, N=154 (3876 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K11_N186.txt: k=11, N=186 (5673 4-APs verified, 0 bad, neg-ctrl PASS)
+[CPP OK] data/CWIN_K12_N224.txt: k=12, N=224 (8251 4-APs verified, 0 bad, neg-ctrl PASS)
+CPP INDEPENDENT VERIFICATION PASSED.
